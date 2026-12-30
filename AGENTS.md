@@ -3,8 +3,9 @@
 
 
 ## What it is
-- The README opens: "This repository is a public version of a larger project focused on AI automation, development education, and business transformation." [README.md]
-- Business: aireinvestor (real estate) [homelab-status /api/registry]
+- Public AI-automation education site, published with GitHub Pages at learn.aireinvestor.com. [README About (agent research 2026-11-03, checked by Mark)]
+- Business: AIreinvestor [README About (agent research 2026-11-03, checked by Mark)]
+- Status: live, not updated since 2025-05 [README About (agent research 2026-11-03, checked by Mark)]
 
 ## Where it runs
 - Repo: [THE-AI-REAL-ESTATE-INVESTOR/AI-REI-TEACHINGS](https://github.com/THE-AI-REAL-ESTATE-INVESTOR/AI-REI-TEACHINGS) [git]
